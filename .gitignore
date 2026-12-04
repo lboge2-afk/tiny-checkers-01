@@ -1,0 +1,9 @@
+sessions_conv/
+merged_dev.py
+merged_dev2.py
+trace_engine.py
+FINAL_SPEC.md
+BB_SPEC.md
+main_bb_egtb_backup.py
+__pycache__/
+out/
